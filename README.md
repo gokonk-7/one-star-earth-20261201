@@ -11,3 +11,14 @@ Entry for the make.fun competition
 `/output/entry.txt`. The review complains about the planet's most
 glaring stocking failure: 71% of it is water, and almost none of it is
 drinkable.
+
+## Run
+
+```sh
+python3 main.py
+cat /output/entry.txt
+```
+
+---
+
+Built for [make.fun](https://make.fun/?ref=sqj6a0rx).
